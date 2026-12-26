@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 19.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 1000 215" enable-background="new 0 0 1000 215" xml:space="preserve">
+<g>
+	<rect x="1" y="196" fill="#FFFFFF" width="998" height="18"/>
+	<path fill="#C9CDCF" d="M998,197v16H2v-16H998 M1000,195H0v20h1000V195L1000,195z"/>
+</g>
+<rect x="889" y="113" fill="#FCFCFC" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" width="40" height="31"/>
+<rect x="893" y="117" fill="#F8F8F8" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" width="32" height="23"/>
+<polyline fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" points="899,113.5 909.5,103 919.5,113 "/>
+<polyline fill-rule="evenodd" clip-rule="evenodd" fill="none" points="899,113.5 909.5,103 919.5,113 "/>
+<g>
+	<path fill="#C9CDCF" d="M909.5,103c-0.8,0-1.5,0.7-1.5,1.5c0,0.8,0.7,1.5,1.5,1.5c0.8,0,1.5-0.7,1.5-1.5
+		C911,103.7,910.3,103,909.5,103L909.5,103z"/>
+</g>
+<g>
+	<path fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M909.5,108c-1.9,0-3.5-1.6-3.5-3.5s1.6-3.5,3.5-3.5
+		s3.5,1.6,3.5,3.5S911.4,108,909.5,108z"/>
+	<path fill="#C9CDCF" d="M909.5,102c1.4,0,2.5,1.1,2.5,2.5s-1.1,2.5-2.5,2.5s-2.5-1.1-2.5-2.5S908.1,102,909.5,102 M909.5,100
+		c-2.5,0-4.5,2-4.5,4.5s2,4.5,4.5,4.5s4.5-2,4.5-4.5S912,100,909.5,100L909.5,100z"/>
+</g>
+<circle fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" cx="86" cy="57" r="28"/>
+<circle fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" cx="86" cy="57" r="22"/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-linecap="square" stroke-miterlimit="10" x1="74" y1="47" x2="86" y2="59"/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-linecap="square" stroke-miterlimit="10" x1="86" y1="59" x2="95" y2="49"/>
+<circle fill-rule="evenodd" clip-rule="evenodd" fill="#C9CDCF" cx="68" cy="57" r="1"/>
+<circle fill-rule="evenodd" clip-rule="evenodd" fill="#C9CDCF" cx="104" cy="57" r="1"/>
+<circle fill-rule="evenodd" clip-rule="evenodd" fill="#C9CDCF" cx="86" cy="39" r="1"/>
+<circle fill-rule="evenodd" clip-rule="evenodd" fill="#C9CDCF" cx="86" cy="75" r="1"/>
+<path fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" d="M300,53.4c-4.6-4.6-12-4.6-16.6,0
+	c-4.6,4.6-4.6,12,0,16.6"/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="283" y1="70" x2="298" y2="86"/>
+<g>
+	<rect x="288" y="186" fill="#FFFFFF" width="52" height="10"/>
+	<path fill="#C9CDCF" d="M339,187v8h-50v-8H339 M341,185h-54v12h54V185L341,185z"/>
+</g>
+<polyline fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" points="314,156 270,110 312.7,62 "/>
+<g>
+	<path fill="#C9CDCF" d="M319.7,58.2c2.8,0,5.4,1.1,7.4,3.1c2,2,3.1,4.6,3.1,7.4c0,2.8-1.1,5.4-3.1,7.4c-2,2-4.6,3.1-7.4,3.1
+		c-2.8,0-5.4-1.1-7.4-3.1c-4.1-4.1-4.1-10.8,0-14.8C314.2,59.3,316.9,58.2,319.7,58.2 M319.7,56.2c-3.2,0-6.4,1.2-8.8,3.7
+		c-4.9,4.9-4.9,12.8,0,17.7c2.4,2.4,5.6,3.7,8.8,3.7c3.2,0,6.4-1.2,8.8-3.7c4.9-4.9,4.9-12.8,0-17.7
+		C326.1,57.4,322.9,56.2,319.7,56.2L319.7,56.2z"/>
+</g>
+<g>
+	
+		<rect x="297.6" y="45.6" transform="matrix(-0.7071 0.7071 -0.7071 -0.7071 549.3748 -127.4005)" fill="#FFFFFF" width="7" height="9"/>
+	<path fill="#C9CDCF" d="M300.4,45.8l4.9,4.9l-3.5,3.5l-4.9-4.9L300.4,45.8 M300.4,43l-6.4,6.4l7.8,7.8l6.4-6.4L300.4,43L300.4,43z"
+		/>
+</g>
+<g>
+	<polygon fill="#FFFFFF" points="292.4,60.5 310.5,42.4 333.1,59.3 309.3,83.1 	"/>
+	<path fill="#C9CDCF" d="M310.6,43.7l21.1,15.7l-22.2,22.2l-15.7-21.1L310.6,43.7 M310.4,41.1l-19.3,19.3l18.1,24.3l25.5-25.5
+		L310.4,41.1L310.4,41.1z"/>
+</g>
+<polygon fill-rule="evenodd" clip-rule="evenodd" fill="none" points="291.1,60.4 310.4,41.1 334.7,59.2 309.2,84.7 "/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="314" y1="158" x2="314" y2="183"/>
+<circle fill-rule="evenodd" clip-rule="evenodd" fill="none" cx="272" cy="110" r="8"/>
+<circle fill="#FFFFFF" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" cx="272" cy="110" r="8"/>
+<circle fill-rule="evenodd" clip-rule="evenodd" fill="none" cx="272" cy="110" r="3"/>
+<circle fill="#FFFFFF" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" cx="272" cy="110" r="3"/>
+<circle fill-rule="evenodd" clip-rule="evenodd" fill="none" cx="314" cy="157" r="8"/>
+<circle fill="#FFFFFF" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" cx="314" cy="157" r="8"/>
+<circle fill-rule="evenodd" clip-rule="evenodd" fill="none" cx="314" cy="157" r="3"/>
+<circle fill="#FFFFFF" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" cx="314" cy="157" r="3"/>
+<path fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" d="M279,99.6c4.6,4.6,12,4.6,16.6,0
+	c4.6-4.6,4.6-12,0-16.6"/>
+<g>
+	<rect x="299" y="182" fill="#FFFFFF" width="31" height="4"/>
+	<path fill="#C9CDCF" d="M329,183v2h-29v-2H329 M331,181h-33v6h33V181L331,181z"/>
+</g>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="307" y1="79" x2="330" y2="56"/>
+<rect x="693" y="82" fill-rule="evenodd" clip-rule="evenodd" fill="#C9CDCF" width="184" height="2"/>
+<g>
+	<rect x="768" y="20" fill="#FCFCFC" width="13" height="63"/>
+	<path fill="#C9CDCF" d="M780,21v61h-11V21H780 M782,19h-15v65h15V19L782,19z"/>
+</g>
+<g>
+	<rect x="752" y="20" fill="#FCFCFC" width="16" height="63"/>
+	<path fill="#C9CDCF" d="M767,21v61h-14V21H767 M769,19h-18v65h18V19L769,19z"/>
+</g>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="756" y1="30" x2="764" y2="30"/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="756" y1="34" x2="764" y2="34"/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="756" y1="77" x2="764" y2="77"/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="772" y1="30" x2="777" y2="30"/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="772" y1="34" x2="777" y2="34"/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="772" y1="77" x2="777" y2="77"/>
+<g>
+	<rect x="798" y="30" fill="#FCFCFC" width="16" height="53"/>
+	<path fill="#C9CDCF" d="M813,31v51h-14V31H813 M815,29h-18v55h18V29L815,29z"/>
+</g>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="802" y1="38" x2="809" y2="38"/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="802" y1="41" x2="809" y2="41"/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="802" y1="76" x2="809" y2="76"/>
+<g>
+	<rect x="712" y="34" fill="#FCFCFC" width="17" height="49"/>
+	<path fill="#C9CDCF" d="M728,35v47h-15V35H728 M730,33h-19v51h19V33L730,33z"/>
+</g>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="718" y1="39" x2="723" y2="39"/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="718" y1="42" x2="723" y2="42"/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="718" y1="75" x2="723" y2="75"/>
+<g>
+	<rect x="814" y="30" fill="#FCFCFC" width="17" height="53"/>
+	<path fill="#C9CDCF" d="M830,31v51h-15V31H830 M832,29h-19v55h19V29L832,29z"/>
+</g>
+<g>
+	<rect x="831" y="25" fill="#FCFCFC" width="15" height="58"/>
+	<path fill="#C9CDCF" d="M845,26v56h-13V26H845 M847,24h-17v60h17V24L847,24z"/>
+</g>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="819" y1="39" x2="825" y2="39"/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="819" y1="42" x2="825" y2="42"/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="819" y1="77" x2="825" y2="77"/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="836" y1="33" x2="841" y2="33"/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="836" y1="36" x2="841" y2="36"/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="836" y1="77" x2="841" y2="77"/>
+<g>
+	<rect x="846" y="62" fill="#FFFFFF" width="21" height="21"/>
+	<path fill="#C9CDCF" d="M866,63v19h-19V63H866 M868,61h-23v23h23V61L868,61z"/>
+</g>
+<rect x="859" y="62" fill="#C9CDCF" width="2" height="20"/>
+<rect x="852" y="62" fill="#C9CDCF" width="2" height="20"/>
+<rect x="847" y="75" fill="#C9CDCF" width="20" height="2"/>
+<rect x="847" y="68" fill="#C9CDCF" width="20" height="2"/>
+<g>
+	<rect x="118" y="127" fill="#DFF7D5" width="105" height="69"/>
+	<path fill="#72C351" d="M222,128v67H119v-67H222 M224,126H117v71h107V126L224,126z"/>
+</g>
+<rect x="75" y="151" fill="#DFF7D5" width="44" height="46"/>
+<rect x="75" y="151" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="44" height="46"/>
+<g>
+	<path fill="#72C351" d="M117,153v42H77v-42H117 M119,151H75v46h44V151L119,151z"/>
+</g>
+<g>
+	<path fill="#72C351" d="M117,153v42H77v-42H117 M119,151H75v46h44V151L119,151z"/>
+</g>
+<g>
+	<rect x="169" y="100" fill="#DFF7D5" width="40" height="27"/>
+	<path fill="#72C351" d="M208,101v25h-38v-25H208 M210,99h-42v29h42V99L210,99z"/>
+</g>
+<g>
+	<rect x="161" y="127" fill="#F8F8F8" width="18" height="39"/>
+	<path fill="#72C351" d="M178,128v37h-16v-37H178 M180,126h-20v41h20V126L180,126z"/>
+</g>
+<g>
+	<rect x="184" y="100" fill="#F8F8F8" width="11" height="18"/>
+	<path fill="#72C351" d="M194,101v16h-9v-16H194 M196,99h-13v20h13V99L196,99z"/>
+</g>
+<g>
+	<polygon fill="#FFFFFF" points="72.2,172 75.8,152 118,152 118,172 	"/>
+	<path fill="#72C351" d="M117,153v18H73.4l3.3-18H117 M119,151H75l-4,22h48V151L119,151z"/>
+</g>
+<rect x="799" y="185" fill="#FFFFFF" width="72" height="12"/>
+<rect x="799" y="185" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="72" height="12"/>
+<g>
+	<path fill="#C9CDCF" d="M869,187v8h-68v-8H869 M871,185h-72v12h72V185L871,185z"/>
+</g>
+<rect x="799" y="185" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="72" height="12"/>
+<rect x="845" y="185" fill="#F8F8F8" width="26" height="12"/>
+<rect x="845" y="185" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="26" height="12"/>
+<g>
+	<path fill="#C9CDCF" d="M869,187v8h-22v-8H869 M871,185h-26v12h26V185L871,185z"/>
+</g>
+<rect x="845" y="185" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="26" height="12"/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="795" y1="186" x2="799.2" y2="186"/>
+<rect x="807" y="175" fill="#FFFFFF" width="57" height="12"/>
+<rect x="807" y="175" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="57" height="12"/>
+<g>
+	<path fill="#C9CDCF" d="M862,177v8h-53v-8H862 M864,175h-57v12h57V175L864,175z"/>
+</g>
+<rect x="807" y="175" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="57" height="12"/>
+<rect x="845" y="175" fill="#F8F8F8" width="19" height="12"/>
+<rect x="845" y="175" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="19" height="12"/>
+<g>
+	<path fill="#C9CDCF" d="M862,177v8h-15v-8H862 M864,175h-19v12h19V175L864,175z"/>
+</g>
+<rect x="845" y="175" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="19" height="12"/>
+<line fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" x1="803" y1="176" x2="807.2" y2="176"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="none" d="M822.6,159.5c-3.6,3.6-6,8.3-6.6,13.6c3.1-1.4,6.4-2.6,9.9-3.5
+	 M846.4,159.5c3.6,3.6,6,8.3,6.6,13.6c-3.1-1.4-6.4-2.6-9.9-3.5 M834.5,157c2.7,0,4.9-2.2,4.9-4.9c0-2.7-2.2-4.9-4.9-4.9
+	s-4.9,2.2-4.9,4.9C829.6,154.8,831.8,157,834.5,157z M838.8,172.4h-8.5c0,0-6.1-1.7-7.2-9c-1-7.1,1.1-14.3,3.6-18.8
+	c3.2-5.7,7.9-8.6,7.9-8.6s4.7,2.9,7.9,8.6c2.5,4.5,4.6,11.7,3.6,18.8C844.9,170.8,838.8,172.4,838.8,172.4z"/>
+<path fill="#FFFFFF" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" d="M822.6,159.5c-3.6,3.6-6,8.3-6.6,13.6
+	c3.1-1.4,6.4-2.6,9.9-3.5"/>
+<path fill="#FFFFFF" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" d="M846.4,159.5c3.6,3.6,6,8.3,6.6,13.6
+	c-3.1-1.4-6.4-2.6-9.9-3.5"/>
+<path fill="#FFFFFF" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" d="M838.8,172h-8.5c0,0-6.1-1.2-7.2-8.6
+	c-1-7.1,1.1-14.3,3.6-18.8c3.2-5.7,7.9-8.6,7.9-8.6c0,0,4.7,2.9,7.9,8.6c2.5,4.5,4.6,11.7,3.6,18.8C844.9,170.8,838.8,172,838.8,172
+	z"/>
+<rect x="830" y="172" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="9" height="4"/>
+<rect x="830" y="172" fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" width="9" height="4"/>
+<g>
+	<rect x="670" y="107" fill="#FFFFFF" width="66" height="83"/>
+	<path fill="#72C351" d="M735,108v81h-64v-81H735 M737,106h-68v85h68V106L737,106z"/>
+</g>
+<g>
+	<rect x="677" y="188" fill="#F8F8F8" width="52" height="8"/>
+	<path fill="#C9CDCF" d="M728,189v6h-50v-6H728 M730,187h-54v10h54V187L730,187z"/>
+</g>
+<rect x="673" y="115" fill="#FFFFFF" width="60" height="65"/>
+<rect x="673" y="115" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="60" height="65"/>
+<g>
+	<path fill="#72C351" d="M731,117v61h-56v-61H731 M733,115h-60v65h60V115L733,115z"/>
+</g>
+<g>
+	<path fill="#72C351" d="M731,117v61h-56v-61H731 M733,115h-60v65h60V115L733,115z"/>
+</g>
+<circle fill-rule="evenodd" clip-rule="evenodd" fill="#C9CDCF" cx="703.5" cy="183.5" r="1.5"/>
+<rect x="700" y="111" fill-rule="evenodd" clip-rule="evenodd" fill="#C9CDCF" width="6" height="2"/>
+<rect x="673" y="115" fill="#DFF7D5" width="60" height="7"/>
+<rect x="673" y="115" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="60" height="7"/>
+<g>
+	<path fill="#72C351" d="M731,117v3h-56v-3H731 M733,115h-60v7h60V115L733,115z"/>
+</g>
+<g>
+	<path fill="#72C351" d="M731,117v3h-56v-3H731 M733,115h-60v7h60V115L733,115z"/>
+</g>
+<g>
+	<rect x="685" y="132" fill="#FFFFFF" width="36" height="36"/>
+	<path fill="#72C351" d="M720,133v34h-34v-34H720 M722,131h-38v38h38V131L722,131z"/>
+</g>
+<polyline fill="#FFFFFF" stroke="#72C351" stroke-width="2" stroke-miterlimit="10" points="710,138 715,138 715,162 691,162 
+	691,138 696,138 "/>
+<rect x="697" y="136" fill-rule="evenodd" clip-rule="evenodd" fill="#72C351" width="11" height="2"/>
+<g>
+	<polygon fill-rule="evenodd" clip-rule="evenodd" fill="#DFF7D5" points="700.1,160.6 703,146.9 705.9,160.6 703,162.8 	"/>
+	<path fill="#72C351" d="M703,151.7l1.8,8.5l-1.8,1.3l-1.8-1.3L703,151.7 M703,142l-4,19.1l4,2.9l4-2.9L703,142L703,142z"/>
+</g>
+<rect x="697.1" y="137.3" transform="matrix(0.7071 -0.7071 0.7071 0.7071 105.0281 535.5623)" fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#72C351" stroke-width="2" stroke-miterlimit="10" width="3.8" height="7.5"/>
+<rect x="705.1" y="137.3" transform="matrix(0.7071 0.7071 -0.7071 0.7071 306.7742 -458.6243)" fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#72C351" stroke-width="2" stroke-miterlimit="10" width="3.8" height="7.5"/>
+<rect x="374" y="4" fill="#F8F8F8" width="253" height="165"/>
+<rect x="374" y="4" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="253" height="165"/>
+<g>
+	<path fill="#C9CDCF" d="M625,6v161H376V6H625 M627,4H374v165h253V4L627,4z"/>
+</g>
+<rect x="374" y="4" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="253" height="165"/>
+<rect x="386" y="16" fill="#FFFFFF" width="229" height="141"/>
+<g>
+	<path fill="#C9CDCF" d="M615,16v141H386V16H615 M617,14H384v145h233V14L617,14z"/>
+</g>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="none" d="M386,16h229v141H386V16z M374,4h253v165H374V4z"/>
+<rect x="599" y="22" fill="#FFFFFF" width="10" height="10"/>
+<rect x="599" y="22" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="10" height="10"/>
+<g>
+	<path fill="#C9CDCF" d="M607,24v6h-6v-6H607 M609,22h-10v10h10V22L609,22z"/>
+</g>
+<rect x="599" y="22" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="10" height="10"/>
+<g>
+	<path fill="#C9CDCF" d="M582,151v6H420v-6H582 M584,149H418v10h166V149L584,149z"/>
+</g>
+<g>
+	<rect x="408" y="31" fill="#FFFFFF" width="183" height="112"/>
+	<path fill="#72C351" d="M590,32v110H409V32H590 M592,30H407v114h185V30L592,30z"/>
+</g>
+<g>
+	<rect x="408" y="30" fill="#FFFFFF" width="183" height="8"/>
+	<path fill="#72C351" d="M590,31v6H409v-6H590 M592,29H407v10h185V29L592,29z"/>
+</g>
+<g>
+	<rect x="408" y="38" fill="#DFF7D5" width="183" height="6"/>
+	<path fill="#72C351" d="M590,39v4H409v-4H590 M592,37H407v8h185V37L592,37z"/>
+</g>
+<rect x="412" y="33" fill-rule="evenodd" clip-rule="evenodd" fill="#72C351" width="2" height="2"/>
+<rect x="416" y="33" fill-rule="evenodd" clip-rule="evenodd" fill="#72C351" width="2" height="2"/>
+<rect x="420" y="33" fill-rule="evenodd" clip-rule="evenodd" fill="#72C351" width="2" height="2"/>
+<rect x="599" y="36" fill="#FFFFFF" width="10" height="10"/>
+<rect x="599" y="36" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="10" height="10"/>
+<g>
+	<path fill="#C9CDCF" d="M607,38v6h-6v-6H607 M609,36h-10v10h10V36L609,36z"/>
+</g>
+<rect x="599" y="36" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="10" height="10"/>
+<rect x="599" y="49" fill="#FFFFFF" width="10" height="10"/>
+<rect x="599" y="49" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="10" height="10"/>
+<g>
+	<path fill="#C9CDCF" d="M607,51v6h-6v-6H607 M609,49h-10v10h10V49L609,49z"/>
+</g>
+<rect x="599" y="49" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="10" height="10"/>
+<rect x="599" y="72" fill="#FFFFFF" width="10" height="10"/>
+<rect x="599" y="72" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="10" height="10"/>
+<g>
+	<path fill="#C9CDCF" d="M607,74v6h-6v-6H607 M609,72h-10v10h10V72L609,72z"/>
+</g>
+<rect x="599" y="72" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="10" height="10"/>
+<rect x="511" y="57" fill-rule="evenodd" clip-rule="evenodd" fill="#72C351" width="57" height="2"/>
+<rect x="511" y="64" fill-rule="evenodd" clip-rule="evenodd" fill="#C9CDCF" width="49" height="2"/>
+<rect x="511" y="81" fill="#DFF7D5" width="28" height="28"/>
+<rect x="511" y="81" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="28" height="28"/>
+<g>
+	<path fill="#72C351" d="M537,83v24h-24V83H537 M539,81h-28v28h28V81L539,81z"/>
+</g>
+<g>
+	<path fill="#72C351" d="M537,83v24h-24V83H537 M539,81h-28v28h28V81L539,81z"/>
+</g>
+<rect x="511" y="71" fill-rule="evenodd" clip-rule="evenodd" fill="#C9CDCF" width="49" height="2"/>
+<rect x="443" y="57" fill="#FFFFFF" width="55" height="52"/>
+<rect x="443" y="57" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="55" height="52"/>
+<g>
+	<path fill="#72C351" d="M496,59v48h-51V59H496 M498,57h-55v52h55V57L498,57z"/>
+</g>
+<g>
+	<path fill="#72C351" d="M496,59v48h-51V59H496 M498,57h-55v52h55V57L498,57z"/>
+</g>
+<polyline fill-rule="evenodd" clip-rule="evenodd" fill="none" points="480.7,67 488,67 488,100 453,100 453,67 458.8,67 "/>
+<polyline fill="none" stroke="#72C351" stroke-width="2" stroke-miterlimit="10" points="480.7,67 488,67 488,100 453,100 453,67 
+	461,67 "/>
+<g>
+	<rect x="463" y="64" fill-rule="evenodd" clip-rule="evenodd" fill="#72C351" width="16" height="2"/>
+</g>
+<polygon fill-rule="evenodd" clip-rule="evenodd" fill="none" points="471,103 465,98.9 471,72 477,98.9 "/>
+<polygon fill="#DFF7D5" stroke="#72C351" stroke-width="2" stroke-miterlimit="10" points="471,103 465,98.9 471,74 477,98.9 "/>
+<polygon fill-rule="evenodd" clip-rule="evenodd" fill="none" points="471,72.3 466.9,76 459,68.7 463.1,65 "/>
+<polygon fill="none" stroke="#72C351" stroke-width="2" stroke-linecap="square" stroke-linejoin="round" stroke-miterlimit="10" points="
+	471,72.3 466.9,76 459,68.7 463.1,65 "/>
+<polygon fill-rule="evenodd" clip-rule="evenodd" fill="none" points="475.1,76 471,72.3 478.9,65 483,68.7 "/>
+<polygon fill="none" stroke="#72C351" stroke-width="2" stroke-linecap="square" stroke-linejoin="round" stroke-miterlimit="10" points="
+	475.1,76 471,72.3 478.9,65 483,68.7 "/>
+<polyline fill-rule="evenodd" clip-rule="evenodd" fill="none" points="590,108 577,108 577,58 590,58 "/>
+<polyline fill="none" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" points="590,108 577,108 577,58 590,58 "/>
+<g>
+	<path fill="#C9CDCF" d="M522,169v8c0,9.7,4.8,15.1,9.7,18h-62c6.8-3.9,10.4-10.1,10.4-18v-8H522 M524,167h-46v10c0,19-22,20-22,20
+		h90c0,0-22,0-22-20V167L524,167z"/>
+</g>
+<g>
+	<rect x="411" y="189" fill="#FFFFFF" width="179" height="7"/>
+	<path fill="#72C351" d="M589,190v5H412v-5H589 M591,188H410v9h181V188L591,188z"/>
+</g>
+<g>
+	<path fill="#72C351" d="M614.5,188c4.2,0,7.7,3,8.4,7h-16.7C606.8,191,610.3,188,614.5,188 M614.5,186c-5.8,0-10.5,4.7-10.5,10.5
+		c0,0.2,0,0.3,0,0.5h21c0-0.2,0-0.3,0-0.5C625,190.7,620.3,186,614.5,186L614.5,186z"/>
+</g>
+<circle fill="#F8F8F8" stroke="#C9CDCF" stroke-width="2" stroke-miterlimit="10" cx="834.5" cy="152.1" r="4.9"/>
+</svg>
