@@ -21,16 +21,77 @@ html,body{min-height:100%;max-width:100%;overflow-x:hidden;}
 #icontent .wsite-image img[src=""]{display:none;}
 #icontent .wsite-gallery img{object-fit:contain;}
 #icontent #navmobile,#icontent .hamburger{display:none !important;}
-@media(max-width:767px){
- body.has-header,body.minimal-header{padding-top:0 !important}
- #icontent #header{position:relative!important;height:auto!important;min-height:0!important;padding:10px 0}
- #icontent #header .header-wrap{width:auto!important;margin:0 12px!important}
- #icontent #header .logo{float:none!important;display:block!important;width:auto!important;text-align:center!important}
- #icontent #nav{display:block!important;float:none!important;width:auto!important;text-align:center!important}
- #icontent #nav ul{display:flex!important;flex-wrap:wrap;justify-content:center;gap:4px 12px}
- #icontent #nav li{display:inline-block!important;float:none!important;}
- #icontent #nav a{display:block!important;padding:4px!important;}
- #icontent .wsite-multicol-table,#icontent .wsite-multicol-tr,#icontent .wsite-multicol-col,#icontent .wsite-multicol-table tbody{display:block!important;width:100%!important;}
- #icontent .wsite-multicol-col{padding:0!important}
- #icontent .container{width:auto!important;max-width:100%!important;padding:0 12px!important;box-sizing:border-box;}
+
+/* Reflow the archived Weebly theme without changing the desktop composition. */
+#icontent .wsite-section-effect-reveal .wsite-section-content > *{visibility:visible}
+#icontent .wsite-image img,#icontent .galleryImageBorder{box-sizing:border-box}
+#icontent .paragraph,#icontent .wsite-content-title{overflow-wrap:anywhere;word-break:normal}
+#icontent a:focus-visible,#icontent button:focus-visible{outline:2px solid #28657c;outline-offset:3px}
+
+/* Tablet and phone navigation: the five links are always visible, with tap targets. */
+@media (max-width:1024px){
+ body.has-header,body.minimal-header{padding-top:0!important}
+ #icontent #header{position:relative!important;height:auto!important;min-height:0!important;padding:0!important}
+ #icontent #header .header-wrap{display:flex!important;flex-direction:column;align-items:center;gap:8px;width:100%!important;height:auto!important;margin:0!important;padding:14px 12px 10px!important;box-sizing:border-box}
+ #icontent #header .logo{display:block!important;float:none!important;text-align:center;width:auto!important;max-width:100%;padding:0!important;margin:0!important;height:auto!important}
+ #icontent #header .logo > span{display:inline-block!important;padding:0!important;margin:0!important}
+ #icontent #header .wsite-logo{display:block!important}
+ #icontent #header #wsite-title{font-size:clamp(22px,4.2vw,29px)!important;line-height:1.25!important;letter-spacing:0!important}
+ #icontent #nav{display:block!important;width:100%!important;float:none!important;text-align:center;margin:0!important;padding:0!important}
+ #icontent #nav:before{display:none!important}
+ #icontent #nav .wsite-menu-default{display:flex!important;align-items:stretch;justify-content:center;flex-wrap:wrap;gap:2px 6px;float:none!important;margin:0!important;padding:0!important;width:100%}
+ #icontent #nav .wsite-menu-default li{display:flex!important;float:none!important;padding:0!important;margin:0!important}
+ #icontent #nav .wsite-menu-default li a{display:flex!important;align-items:center;justify-content:center;min-height:44px;box-sizing:border-box;padding:8px 10px!important;font-size:14px!important;line-height:1.3!important;letter-spacing:.04em!important;white-space:nowrap;color:#28657c!important;border-bottom:2px solid transparent}
+ #icontent #nav #active a{font-weight:700!important;border-bottom-color:#28657c;background:rgba(40,101,124,.075);border-radius:4px 4px 0 0}
+ #icontent #nav a:focus-visible{outline-offset:-2px}
+}
+
+/* Phone and narrow tablet: natural single-column reading order, no clipping. */
+@media (max-width:900px){
+ #icontent_container,#icontent{width:100%!important;height:auto!important;min-width:0}
+ #icontent .wsite-section{height:auto!important;min-height:0!important}
+ #icontent .container{width:100%!important;max-width:700px!important;padding:clamp(20px,4.5vw,36px) clamp(16px,4.5vw,32px)!important;box-sizing:border-box;margin:0 auto!important;overflow:visible!important}
+ #icontent .wsite-section-content,#icontent .wsite-section-elements,#icontent .element-box,#icontent .element-box-contents,#icontent .element{min-width:0;max-width:100%;box-sizing:border-box}
+ #icontent .wsite-multicol,#icontent .wsite-multicol-table-wrap{width:100%!important;min-width:0!important;max-width:100%!important;margin:0!important;padding:0!important}
+ #icontent .wsite-multicol-table,#icontent .wsite-multicol-table tbody,#icontent .wsite-multicol-tr,#icontent .wsite-multicol-col{display:block!important;width:100%!important;min-width:0!important;max-width:100%!important;box-sizing:border-box;margin:0!important;padding:0!important}
+ #icontent .wsite-multicol-col + .wsite-multicol-col{margin-top:16px!important}
+ #icontent .wsite-multicol-col-tiny{display:none!important}
+ #icontent .wsite-multicol-col:not(:has(li:not(.wsite-spacer-li))){display:none!important}
+ #icontent .columnlist{width:100%!important;max-width:100%!important;margin:0!important;padding:0!important}
+ #icontent .wsite-spacer{max-height:clamp(12px,3.5vw,28px)!important}
+ #icontent .wsite-spacer-li + .wsite-spacer-li{display:none!important}
+ #icontent .paragraph > br:first-child,#icontent .paragraph > br:first-child + br{display:none}
+ #icontent .wsite-image{margin-left:0!important;margin-right:0!important}
+ #icontent .wsite-image[style*="padding-top:100px"]{padding-top:12px!important}
+ #icontent .wsite-image a[href]{max-width:100%}
+ #icontent .wsite-image img,#icontent .galleryImageBorder{max-width:100%!important;height:auto!important}
+ #icontent .paragraph{font-size:clamp(16px,2.4vw,18px)!important;line-height:1.8!important;overflow-wrap:anywhere}
+ #icontent .wsite-content-title{font-size:clamp(25px,4.3vw,34px)!important;line-height:1.3!important;letter-spacing:0!important}
+ #icontent .wsite-content-title font[size="6"],#icontent .paragraph font[size="6"]{font-size:clamp(25px,4.3vw,32px)!important;line-height:1.3!important}
+ #icontent .paragraph font[size="5"]{font-size:clamp(19px,3.5vw,25px)!important;line-height:1.55!important}
+ #icontent .wsite-button{max-width:100%;box-sizing:border-box;min-height:44px}
+ #icontent .wsite-button-inner{white-space:normal!important}
+ #icontent .kent-youtube,#icontent .kent-youtube-frame{width:100%!important;max-width:100%!important}
+ #icontent .kent-youtube-fallback a{min-height:44px!important}
+ #icontent #game-model-carousel{margin:clamp(22px,5vw,45px) auto!important;max-width:720px}
+ #icontent .kent-model-frame{touch-action:pan-y}
+ #icontent .kent-model-help{line-height:1.5!important}
+ /* The original hero uses hand-inserted spaces to position desktop text. */
+ #icontent .wsite-header-section{background-position:20% center!important}
+ #icontent .wsite-header-section .banner{display:flex!important;align-items:flex-end;min-height:clamp(380px,66vw,510px);box-sizing:border-box}
+ #icontent .wsite-header-section .banner-inner{display:block!important;width:100%;box-sizing:border-box;margin:0 auto!important;padding:26px 18px 32px!important;background:linear-gradient(transparent,rgba(0,0,0,.36))}
+ #icontent .wsite-header-section .wsite-spacer-li,#icontent .kent-hero-indent{display:none!important}
+ #icontent .wsite-header-section .paragraph{font-size:15px!important;line-height:1.6!important;letter-spacing:1.5px!important;text-align:center!important;margin:0 0 14px!important;text-shadow:0 1px 5px #333}
+ #icontent .wsite-header-section .wsite-content-title{font-size:clamp(35px,10vw,64px)!important;line-height:1.12!important;letter-spacing:1px!important;text-align:center!important;margin:0!important;text-shadow:0 2px 8px #333}
+}
+@media (max-width:600px){
+ #icontent #nav .wsite-menu-default{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr));max-width:400px;margin:auto!important;gap:2px 4px}
+ #icontent #nav .wsite-menu-default li{grid-column:span 2}
+ #icontent #nav .wsite-menu-default li:nth-last-child(-n+2){grid-column:span 3}
+ #icontent #nav .wsite-menu-default li a{width:100%}
+}
+@media (max-width:360px){
+ #icontent #nav .wsite-menu-default{gap:0 2px}
+ #icontent #nav .wsite-menu-default li a{padding:8px 8px!important;font-size:13px!important}
+ #icontent .container{padding-left:14px!important;padding-right:14px!important}
 }
