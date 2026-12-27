@@ -95,3 +95,28 @@ html,body{min-height:100%;max-width:100%;overflow-x:hidden;}
  #icontent #nav .wsite-menu-default li a{padding:8px 8px!important;font-size:13px!important}
  #icontent .container{padding-left:14px!important;padding-right:14px!important}
 }
+
+
+/* Keep actual text lines well inside narrow phone screens, independently of artwork width. */
+@media (max-width:900px){
+ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+ #icontent .wsite-section .paragraph,
+ #icontent .wsite-section .wsite-content-title{
+  box-sizing:border-box!important;
+  width:100%!important;
+  max-width:640px!important;
+  margin-inline:auto!important;
+  padding-inline:clamp(18px,4.6vw,26px)!important;
+  overflow-wrap:anywhere!important;
+  word-break:normal!important;
+  white-space:normal!important;
+  hyphens:auto;
+ }
+ #icontent .wsite-section .paragraph :is(font,span,strong,em,a),
+ #icontent .wsite-section .wsite-content-title :is(font,span,strong,em,a){
+  max-width:100%;overflow-wrap:anywhere!important;word-break:normal!important;white-space:normal!important;
+ }
+ #icontent .wsite-header-section .paragraph,
+ #icontent .wsite-header-section .wsite-content-title{padding-inline:clamp(12px,3.5vw,24px)!important}
+ #icontent .kent-model-help{padding-inline:14px!important;overflow-wrap:anywhere}
+}
